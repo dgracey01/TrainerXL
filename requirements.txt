@@ -1,0 +1,5 @@
+# TrainerXL app deps (the web/preview UI). Pure Python — no torch needed here.
+# Torch + the sd-scripts engine deps are installed hardware-aware by setup_env.py.
+gradio>=4.0
+PyYAML>=6.0
+psutil>=5.9

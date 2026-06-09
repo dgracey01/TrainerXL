@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# TrainerXL runtime / local data (NOT source)
+datasets/
+output/
+times/
+jobs/
+queue/
+models/
+logs/
+*.log
+.trainerxl_state.json
+last_device.txt
+web/.restart
+
+# Machine-specific
+*.lnk
+
+# Vendored engine CI workflows (if present)
+engine/sd-scripts/.github/
